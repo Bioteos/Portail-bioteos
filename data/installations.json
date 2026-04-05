@@ -1,0 +1,1052 @@
+[
+  {
+    "_creationTime": 1773240941710.5454,
+    "_id": "k171hr5t46psra4sksab4gnh8582p5gw",
+    "deviceSN": "70B3D540F659951D",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-2",
+      "org": "nord",
+      "room": "b-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.546,
+    "_id": "k1755ppnq4cb8yrtppk8p3p28582pwxk",
+    "deviceSN": "70B3D540F6599425",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-4",
+      "org": "nord",
+      "room": "b-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.548,
+    "_id": "k1728hk4t9163y06qhq0ft093d82qqtq",
+    "deviceSN": "70B3D540F65994BE",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "c-open-space-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.549,
+    "_id": "k172yvrd32vfjfa46td4vtwjds82pq76",
+    "deviceSN": "70B3D540F65994D6",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "e-cafeteria-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5505,
+    "_id": "k172j0mjxmgm7ah04d7gehv6zs82pqfd",
+    "deviceSN": "70B3D540F659952F",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "mediatheque-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5522,
+    "_id": "k17eaw7yznw9xtpsrv0z760xnn82psgh",
+    "deviceSN": "70B3D540F659955A",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "b-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5525,
+    "_id": "k17a9s6xqcdr9d06f8wdth9s6d82p6k4",
+    "deviceSN": "70B3D540F659949A",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "hall-d-accueil-reception-oxylon"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5554,
+    "_id": "k17b8x61007m7xhncfpwt66n3s82qvyr",
+    "deviceSN": "70B3D540F65994F8",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-4",
+      "org": "nord",
+      "room": "d-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5562,
+    "_id": "k17azz9jm5858td21xh2zqrm0982p93e",
+    "deviceSN": "70B3D540F65994E9",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "c-cafeteria-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5579,
+    "_id": "k171pjaxkyb9nz2y5yew6gf7bn82pqz2",
+    "deviceSN": "70B3D540F65995B3",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-6",
+      "org": "nord",
+      "room": "b-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5608,
+    "_id": "k17extnb1z3f9n8g1c9bax57w182pqwp",
+    "deviceSN": "70B3D540F65994FC",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "kiosque-informatique"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5625,
+    "_id": "k175w00j52v78mwc8v29d6vqcd82p5tq",
+    "deviceSN": "70B3D540F6599496",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "pole-sante-travail-salle-d-attente-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5642,
+    "_id": "k1770qm55drbr0qqh35vqmf23n82qrpt",
+    "deviceSN": "70B3D540F659944F",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "d-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5657,
+    "_id": "k178hpb8bvw0a2xn88j93vg5j582qg6q",
+    "deviceSN": "70B3D540F659940A",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "a-salle-de-formation-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5662,
+    "_id": "k17bg071jp8qgsff2234gkbtgd82p511",
+    "deviceSN": "70B3D540F65994F7",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "a-salle-de-sport-oxylon"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5667,
+    "_id": "k176dsta5hswswd5am3fme93sn82pxzq",
+    "deviceSN": "70B3D540F65995B7",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-3",
+      "org": "nord",
+      "room": "d-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5684,
+    "_id": "k178mcpcmdc0mnss2297xgtbk982phpp",
+    "deviceSN": "70B3D540F659A00D",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-3",
+      "org": "nord",
+      "room": "b-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5747,
+    "_id": "k17d92r0jqf441f5gqm5e8gw5982q2sy",
+    "deviceSN": "70B3D540F659952D",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "c-open-space-imprimante-oxylon"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5757,
+    "_id": "k17b0a7vpx3j842wvzjy39s39182pyfa",
+    "deviceSN": "70B3D540F6599446",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "b-cafeteria-oxylon"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5762,
+    "_id": "k171vb2x28db447jy4tda1hecx82qz4a",
+    "deviceSN": "70B3D540F6599542",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "d-reprographie-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.577,
+    "_id": "k175tvzxcnhj0w47xm360mw92182pj6s",
+    "deviceSN": "70B3D540F6599490",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "d-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.578,
+    "_id": "k1714qm2vpsgberz74x5eq57j982p896",
+    "deviceSN": "70B3D540F6599535",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-8",
+      "org": "nord",
+      "room": "b-cafeteria-oxylon-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5796,
+    "_id": "k1738g6t3c35pwbfs0ma4ryjx182qem9",
+    "deviceSN": "70B3D540F65995ED",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-5",
+      "org": "nord",
+      "room": "b-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5803,
+    "_id": "k17a5xfahkka8a6xf9035t137582pbdg",
+    "deviceSN": "70B3D540F659A005",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-2",
+      "org": "nord",
+      "room": "d-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5835,
+    "_id": "k175pxr474e8phgwpd7tw4rzp982p39p",
+    "deviceSN": "70B3D540F65994CE",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "c-cafeteria-fond"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5837,
+    "_id": "k170p79nhjfj8mrx8ygqx66r4x82pynh",
+    "deviceSN": "70B3D540F65995CA",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-6",
+      "org": "nord",
+      "room": "d-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.585,
+    "_id": "k172xz4k6bac5nypjqkwa5pm7x82qz95",
+    "deviceSN": "70B3D540F6599475",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-8",
+      "org": "nord",
+      "room": "d-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5852,
+    "_id": "k17a76cp40g30q80rmdsf5kaqs82pd8n",
+    "deviceSN": "70B3D540F65994EB",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "c-bureau-de-m-bertout"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5884,
+    "_id": "k171z101k59mw8g4rkdzb0kw1n82p12t",
+    "deviceSN": "70B3D540F6599510",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "e-syndicat-sud-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.591,
+    "_id": "k17ba1vszrz6y71m9tkxb7zred82psej",
+    "deviceSN": "70B3D540F65994C1",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-5",
+      "org": "nord",
+      "room": "d-cafeteria-m1"
+    },
+    "uninstalledAt": 1770163200000.0
+  },
+  {
+    "_creationTime": 1773240941710.5928,
+    "_id": "k17ehrxw13ymrx83dx4sd269rx82p5rf",
+    "deviceSN": "70B3D540F6599580",
+    "deviceType": "sensor",
+    "installedAt": 1767571200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-4",
+      "org": "nord",
+      "room": "d-open-space-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5645,
+    "_id": "k1715287v15mefrb5vznfpzmf182q0m6",
+    "deviceSN": "OXS-046",
+    "deviceType": "purifier",
+    "installedAt": 1768867200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "hall-d-accueil-reception-oxylon"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5654,
+    "_id": "k179pvq79hwbqg9sj249vpth0d82qbqq",
+    "deviceSN": "OXS-055",
+    "deviceType": "purifier",
+    "installedAt": 1768867200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-8",
+      "org": "nord",
+      "room": "b-cafeteria-oxylon-m1-m2"
+    },
+    "uninstalledAt": 1772496000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5718,
+    "_id": "k1797y4b2c863bfq2pnmk6nnys82qv8h",
+    "deviceSN": "OXS-048",
+    "deviceType": "purifier",
+    "installedAt": 1768867200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "c-open-space-imprimante-oxylon"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5774,
+    "_id": "k17br19ccpw281gmftzce64w8x82q9z2",
+    "deviceSN": "OXS-036",
+    "deviceType": "purifier",
+    "installedAt": 1768867200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "b-cafeteria-oxylon"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5784,
+    "_id": "k1749c46v1h266vxfb8gvp2pps82p34r",
+    "deviceSN": "OXS-037",
+    "deviceType": "purifier",
+    "installedAt": 1768867200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "a-salle-de-sport-oxylon"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5896,
+    "_id": "k170kg17cm3zbxx8xy14m7g9ps82qte3",
+    "deviceSN": "70B3D540F65994BE",
+    "deviceType": "sensor",
+    "installedAt": 1770163200000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "b-open-space-m2"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5452,
+    "_id": "k1709jkg8c74rc47cf686hsbe582q27h",
+    "deviceSN": "70B3D540F65995ED",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-5",
+      "org": "nord",
+      "room": "c-open-space-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.5461,
+    "_id": "k17cc8h9vcfbv8pj6ckc5b4ych82psef",
+    "deviceSN": "70B3D540F6599425",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-4",
+      "org": "nord",
+      "room": "c-open-space-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.5503,
+    "_id": "k17d2r2qht4bgxxpgdnts7rprh82qxvh",
+    "deviceSN": "70B3D540F6599475",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-8",
+      "org": "nord",
+      "room": "e-open-space-imprimante-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.5557,
+    "_id": "k174ch8kyhavddk661y1dhyk4s82q70b",
+    "deviceSN": "70B3D540F65995B3",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-6",
+      "org": "nord",
+      "room": "c-open-space-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.561,
+    "_id": "k1707184vjbrvqrm98zfx3qnks82q1zz",
+    "deviceSN": "70B3D540F65995CA",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-6",
+      "org": "nord",
+      "room": "e-open-space-imprimante-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.563,
+    "_id": "k171j15gmw5dhkpbp41k857p7s82q02a",
+    "deviceSN": "70B3D540F65995B7",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-3",
+      "org": "nord",
+      "room": "e-open-space-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.57,
+    "_id": "k172fkh82ka9btbcpr1480h7kn82p4kf",
+    "deviceSN": "70B3D540F659955A",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "a-open-space-imprimante-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.5706,
+    "_id": "k1792rpxfcmchz03hbtvevjgqx82pkh7",
+    "deviceSN": "70B3D540F6599490",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "b-open-space-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.575,
+    "_id": "k17d7ac5w4273qm6mm089fmtch82p0ba",
+    "deviceSN": "70B3D540F659944F",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "e-open-space-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.58,
+    "_id": "k17a89pvq38ftzz0b10q99wy3s82pphy",
+    "deviceSN": "70B3D540F65994F8",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-4",
+      "org": "nord",
+      "room": "e-open-space-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.587,
+    "_id": "k17fvvtg5jj12jpj3afv2kz8eh82qbwx",
+    "deviceSN": "70B3D540F65994C1",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-5",
+      "org": "nord",
+      "room": "e-open-space-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.5886,
+    "_id": "k173p0b0j9kjtz5n98vwx6ferx82qwds",
+    "deviceSN": "70B3D540F659A00D",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-3",
+      "org": "nord",
+      "room": "c-open-space-imprimante-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.594,
+    "_id": "k1792xjw1xqt2xr93q5g8vmzw982pfjs",
+    "deviceSN": "70B3D540F659A005",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-2",
+      "org": "nord",
+      "room": "e-open-space-imprimante-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.5955,
+    "_id": "k17df8gm92cwxfnqtz1fnmbac582pgft",
+    "deviceSN": "70B3D540F659951D",
+    "deviceType": "sensor",
+    "installedAt": 1770211800000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-2",
+      "org": "nord",
+      "room": "c-open-space-imprimante-m2"
+    },
+    "uninstalledAt": 1772524800000.0
+  },
+  {
+    "_creationTime": 1773240941710.5464,
+    "_id": "k17ax0etk0b4nt39j1qq7a2yxs82p6br",
+    "deviceSN": "70B3D540F65994D6",
+    "deviceType": "sensor",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "a-cafeteria-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5488,
+    "_id": "k175b27pe03pnwcj0qb954ya2d82px9h",
+    "deviceSN": "70B3D540F6599510",
+    "deviceType": "sensor",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "d-open-space-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5515,
+    "_id": "k17de40d6catw21gcm58a16axn82pcjv",
+    "deviceSN": "70B3D540F6599535",
+    "deviceType": "sensor",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "hall-d-accueil-entree-oxylon-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5586,
+    "_id": "k17eetgzrgmy77094rbyejhby982qm9t",
+    "deviceSN": "70B3D540F6599542",
+    "deviceType": "sensor",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "c-petite-salle-de-reunion-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5754,
+    "_id": "k171yhg5a1rbfewr4jeh64813h82q5tp",
+    "deviceSN": "70B3D540F659940A",
+    "deviceType": "sensor",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "d-salle-evenementielle-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5771,
+    "_id": "k17dpbcgn36jtnv8hf2faakj6h82pvn5",
+    "deviceSN": "70B3D540F65994E9",
+    "deviceType": "sensor",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "b-salle-de-reunion-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5793,
+    "_id": "k17etze2prgygvrvm15h865df982p54j",
+    "deviceSN": "70B3D540F659952F",
+    "deviceType": "sensor",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "c-comite-des-uvres-sociales-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.593,
+    "_id": "k17fq9s9vr09srw8k7mmxw9pc182pt58",
+    "deviceSN": "70B3D540F6599496",
+    "deviceType": "sensor",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "e-cabinet-medical-e007-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5945,
+    "_id": "k1754hk262vc9gedh0d96vy6xx82qv6t",
+    "deviceSN": "OXS-055",
+    "deviceType": "purifier",
+    "installedAt": 1772496000000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "rdc",
+      "org": "nord",
+      "room": "hall-d-accueil-entree-oxylon-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.551,
+    "_id": "k173wz77b98pz4skzvyb7e5dwd82qnrp",
+    "deviceSN": "70B3D540F65995B3",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-6",
+      "org": "nord",
+      "room": "a-open-space-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5513,
+    "_id": "k175v2kh9xyhkm4q43wcyptnn582phep",
+    "deviceSN": "70B3D540F6599490",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-1",
+      "org": "nord",
+      "room": "b-salle-de-reunion-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.554,
+    "_id": "k17d0c8dmqqrjxj0byyx884zk582q2mm",
+    "deviceSN": "70B3D540F65995CA",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-6",
+      "org": "nord",
+      "room": "d-work-cafe-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5542,
+    "_id": "k17a9q4gmgtqdq22artnpnesnd82q7ec",
+    "deviceSN": "70B3D540F659951D",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-2",
+      "org": "nord",
+      "room": "b-salle-de-reunion-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5566,
+    "_id": "k17f01xv5zfhn6hzfrcr4c2nxn82q7sj",
+    "deviceSN": "70B3D540F65994F8",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-4",
+      "org": "nord",
+      "room": "b-open-space-imprimante-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5571,
+    "_id": "k174c357p2nyhrn14kcxdpz11582qe21",
+    "deviceSN": "70B3D540F65994C1",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-5",
+      "org": "nord",
+      "room": "d-open-space-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5593,
+    "_id": "k1742re8bq9y0z7jvmexyjtwxx82qe4g",
+    "deviceSN": "70B3D540F659A005",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-2",
+      "org": "nord",
+      "room": "d-open-space-imprimante-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5615,
+    "_id": "k170hbj6s0ymh2nps45p7zrqk982qm91",
+    "deviceSN": "70B3D540F6599425",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-4",
+      "org": "nord",
+      "room": "a-reprographie-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.562,
+    "_id": "k17d2yd0tw178e17jyby8w0gk582p8ma",
+    "deviceSN": "70B3D540F6599580",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-4",
+      "org": "nord",
+      "room": "b-espace-de-coworking-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.567,
+    "_id": "k173n2wzzqnz00kns8ge233tds82qmv2",
+    "deviceSN": "70B3D540F65995ED",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-5",
+      "org": "nord",
+      "room": "a-open-space-imprimante-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5752,
+    "_id": "k17e0vbe77jmsm1yrae3f8e51982q69r",
+    "deviceSN": "70B3D540F6599475",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-8",
+      "org": "nord",
+      "room": "d-open-space-imprimante-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5767,
+    "_id": "k1781v228rq9ccz073mfg3rwvd82pjjk",
+    "deviceSN": "70B3D540F659944F",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "d-salle-de-reunion-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5889,
+    "_id": "k1777tjr21xpndv5vd086yvfan82p100",
+    "deviceSN": "70B3D540F65995B7",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-3",
+      "org": "nord",
+      "room": "d-work-cafe-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5898,
+    "_id": "k17fv6aysz59qmf882r4n7yxqs82qdpz",
+    "deviceSN": "70B3D540F659955A",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-7",
+      "org": "nord",
+      "room": "a-open-space-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  },
+  {
+    "_creationTime": 1773240941710.5906,
+    "_id": "k170vykstvzz6dq27z76815d6982p5ay",
+    "deviceSN": "70B3D540F659A00D",
+    "deviceType": "sensor",
+    "installedAt": 1772582400000.0,
+    "path": {
+      "building": "departement-du-nord-nouveau-forum",
+      "floor": "etage-3",
+      "org": "nord",
+      "room": "a-open-space-m3"
+    },
+    "uninstalledAt": 1775088000000.0
+  }
+]

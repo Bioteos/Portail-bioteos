@@ -1,0 +1,84 @@
+{
+  "sites": {
+    "departement-du-nord-nouveau-forum": {
+      "address": "Lille",
+      "geocoding": {
+        "lat": 50.630951,
+        "lon": 3.045391,
+        "score": 0.9603836363636362,
+        "confidence": "high",
+        "label": "Lille",
+        "postcode": "59000",
+        "city": "Lille",
+        "department": "59",
+        "geocoded_at": "2026-04-04T23:59:05.943668+00:00"
+      },
+      "region": {
+        "is_idf": false,
+        "region": "Hors Île-de-France",
+        "department": "59",
+        "recommended_provider": "open_meteo",
+        "enhanced_provider": "atmo_hdf_wfs"
+      },
+      "data_date_range": {
+        "min": "2026-01-05T01:00:00+01:00",
+        "max": "2026-04-02T01:00:00+02:00"
+      },
+      "outdoor_source": {
+        "id": "open_meteo_50.6310_3.0454",
+        "provider": "open_meteo",
+        "name": "CAMS grille (50.63, 3.05)",
+        "station_type": "background",
+        "lat": 50.630951,
+        "lon": 3.045391,
+        "distance_km": 0.0,
+        "distance_m": 0,
+        "pollutants_available": [
+          "no2",
+          "so2",
+          "o3",
+          "pm25",
+          "pm10"
+        ],
+        "selection_score": 1.0,
+        "selection_reason": "très proche (0.0 km) · station de fond urbain · tous les polluants disponibles",
+        "alternatives": [],
+        "is_active": true,
+        "selected_at": "2026-04-04T23:59:06.801778+00:00",
+        "match_mode": "grid_interpolation",
+        "lib_zone": null,
+        "code_zone": null,
+        "lib_qual": null,
+        "code_qual": null,
+        "date_ech": null,
+        "code_pm25": null,
+        "code_pm10": null,
+        "code_no2": null,
+        "code_o3": null,
+        "code_so2": null,
+        "timestamp": null
+      }
+    },
+    "test-lille": {
+      "address": "51 Rue Gustave Delory, 59800 Lille",
+      "geocoding": {
+        "lat": 50.6292,
+        "lon": 3.0573,
+        "score": 0.95,
+        "confidence": "high",
+        "label": "51 Rue Gustave Delory, 59800 Lille",
+        "postcode": "59800",
+        "city": "Lille",
+        "department": "59 Nord",
+        "geocoded_at": "2026-04-04T13:32:43.850868+00:00"
+      },
+      "region": {
+        "is_idf": false,
+        "region": "Hors Île-de-France",
+        "department": "59",
+        "recommended_provider": "atmo_hdf_wfs"
+      }
+    }
+  },
+  "api_keys": {}
+}

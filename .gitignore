@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+*.csv
+data/outdoor_measurements.json
+data/outdoor_comparisons.json
+data/health_risk_data.json
